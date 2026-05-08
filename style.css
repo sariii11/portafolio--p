@@ -1,78 +1,30 @@
-*{
-    padding: 0;
-    margin: 0;
-}
-body{
-    background-color: rgb(255, 245, 157);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    font-family: Arial, Helvetica, sans-serif;
-}
-/* contenedor de la pagina */
-.contenedor{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px;
-    padding: 20px;
-}
-/*targeta de presentacion*/
-.tarjeta{
-    background-color: rgb(206, 179, 91);
-    width: 250px;
-    border-radius: 40px;
-    display: flex;
-    flex-direction: column;
-    padding: 20px;
-    justify-content: space-around;
-    gap: 15px;
-}
-
-img{
-    width: 150px;
-    align-self: center;
-    border-radius: 76px;
-}
 h1{
-    font-size: 20px;
-    text-align: center;
-    color: black;
+    font-family: helvetica;
+    color:mediumseagreen
 }
-p{
-    font-size: 14px;
-    text-align: justify;
-    color: rgb(0, 0, 0);
-    line-height: 1.5;
+h2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+color:rgb(73, 131, 15)
 }
-
-a{
-    color: rgb(187, 83, 135);
-    text-align: right;
-    text-decoration: none;
-    transition: color 0.3s;
+#palmira{
+    background-color: rgb(238, 231, 131);
 }
-
-a:hover{
-    color: crimson;
+#ubi{
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+    
 }
-/* boton "ver mas"*/
-.btn-ver-mas{
-    display: inline-block;
-    padding: 15px 35px;
-    background: linear-gradient(135deg, #0593a2, #00d9ff);
-    color:white;
-    text-decoration: none;
-    border-radius: 30px;
-    font-weight: bold;
-    font-size: 16px;
-    text-align: center;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(5, 147, 162, 0.3);
+#reco{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
-btn-ver-mas:hover{
-    transform: translateY(-3px);
-    box-shadow: 0 8px 25px rgba(5, 147, 162, 0.5) ;
-    background: linear-gradient(135deg, #00d9ff,#0593a2);
+table{
+    background-color: darkgoldenrod;
+}
+h3{
+    color:goldenrod
+}
+#como{
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+#mejo{
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
 }
